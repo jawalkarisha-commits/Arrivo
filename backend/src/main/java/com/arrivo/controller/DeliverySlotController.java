@@ -15,7 +15,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/delivery-slots")
-@CrossOrigin(origins = "http://localhost:5173")
 public class DeliverySlotController {
 
     private final DeliverySlotService deliverySlotService;

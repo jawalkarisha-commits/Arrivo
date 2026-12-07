@@ -12,7 +12,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/organizations")
-@CrossOrigin(origins = "http://localhost:5173")
 public class OrganizationController {
 
     private final OrganizationService organizationService;

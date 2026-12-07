@@ -9,7 +9,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/booking-audits")
-@CrossOrigin(origins = "http://localhost:5173")
 public class BookingAuditController {
 
     private final BookingAuditRepository bookingAuditRepository;

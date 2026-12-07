@@ -11,7 +11,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/parcels")
-@CrossOrigin(origins = "http://localhost:5173")
 public class ParcelController {
 
     private final ParcelService parcelService;
